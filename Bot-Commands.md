@@ -1,6 +1,8 @@
-All commands are restricted to users in the `Instructor` whitelist or the active bot owner. 
+All commands are restricted to users in the `Instructor` whitelist or the active bot owner(s). 
 
 # Attendance
+
+Starting an attedance session is only supported in normal [voice channels](https://discordpy.readthedocs.io/en/stable/api.html?highlight=discord%20channel#discord.VoiceChannel), other channel type such as Stages are not supported. The bot **must** have the `View Channel` permission for the target channel, whether that be through an explicit permission (channel override or role), or inhereited (such as through the @everyone role).
 
 | Command | Description                                                  | Usage                         |
 | ------- | ------------------------------------------------------------ | ----------------------------- |
@@ -10,6 +12,8 @@ All commands are restricted to users in the `Instructor` whitelist or the active
 | clear   | Permanently delete all activity from the last active session | /attendance clear             |
 
 # Instructor
+
+The bot application owner(s) are always counted as instructors, whether or not they are epxlicitly in the whitelist. If the bot application is [team owned](https://discord.com/developers/docs/topics/teams), all users on the team are counted as owners, and therefore counted as valid instructors.
 
 | Command | Description                                                 | Usage                         |
 | ------- | ----------------------------------------------------------- | ----------------------------- |
