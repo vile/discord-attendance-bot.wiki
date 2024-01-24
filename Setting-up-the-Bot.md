@@ -12,8 +12,8 @@ Instructors are added and removed with the `/instructor add [member]` and `/inst
 
 ## Changing Required Attendance
 
-By default, a user is required to be present in [50% of snapshots](https://github.com/vile/discord-attendance-bot/blob/master/main.py#L43). To view the current required attendance, use the `/settings get-attendance` command. To change the current required attendance, use the `/settings set-attendance [rate]` command, where `rate` (denoted in decimal format, e.g., 0.5 = 50%) is the percentage of snapshots a user must be present in the counted as "in attendance."
+By default, a user is required to be present in [50% of snapshots](https://github.com/vile/discord-attendance-bot/blob/master/main.py#L43). To view the current required attendance, use the `/settings get-attendance` command. To change the current required attendance, use the `/settings set-attendance [rate]` command, where `rate` (denoted in decimal format, e.g., 0.5 = 50%) is the percentage of snapshots a user must be present in the counted as "in attendance." See the full [Settings commands group](https://github.com/vile/discord-attendance-bot/wiki/Bot-Commands#settings).
 
 ## Changing Snapshot Interval
 
-By default, a snapshot is taken [every 3 seconds](https://github.com/vile/discord-attendance-bot/blob/master/main.py#L46). To view the current snapshot interval, use the `/settings get-interval` command. To change the current snapshot interval, use the `/settings set-interval [interval]` command, where `interval` (denoted in whole seconds) is the amount of time between snapshots.
+By default, a snapshot is taken [every 3 seconds](https://github.com/vile/discord-attendance-bot/blob/master/main.py#L46). To view the current snapshot interval, use the `/settings get-interval` command. To change the current snapshot interval, use the `/settings set-interval [interval]` command, where `interval` (denoted in whole seconds) is the amount of time between snapshots. See the full [Settings commands group](https://github.com/vile/discord-attendance-bot/wiki/Bot-Commands#settings).
