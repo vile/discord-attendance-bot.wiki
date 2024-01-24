@@ -1,6 +1,6 @@
 All commands are restricted to users in the `Instructor` whitelist or the active bot owner. 
 
-### Attendance
+# Attendance
 
 | Command | Description                                                  | Usage                         |
 | ------- | ------------------------------------------------------------ | ----------------------------- |
@@ -9,7 +9,7 @@ All commands are restricted to users in the `Instructor` whitelist or the active
 | get     | Get an attendance report for the last active session         | /attendance get               |
 | clear   | Permanently delete all activity from the last active session | /attendance clear             |
 
-### Instructor
+# Instructor
 
 | Command | Description                                                 | Usage                         |
 | ------- | ----------------------------------------------------------- | ----------------------------- |
@@ -17,7 +17,7 @@ All commands are restricted to users in the `Instructor` whitelist or the active
 | remove  | Remove an existing instructor from the instructor whitelist | /instructor remove \[member\] |
 | show    | Show the current list of users on the instructor whitelist  | /instructor show              |
 
-### Settings
+# Settings
 
 | Command        | Description                                  | Usage                               |
 | -------------- | -------------------------------------------- | ----------------------------------- |
