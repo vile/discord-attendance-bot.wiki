@@ -9,3 +9,11 @@ There are only three main settings that need to be changed on the bot: adding/re
 ## Adding and Removing Instructors
 
 Instructors are added and removed with the `/instructor add [member]` and `/instructor remove [member]` commands from the [Instructor command group](https://github.com/vile/discord-attendance-bot/wiki/Bot-Commands#instructor). It should be kept in mind that the bot application owner(s) are always counted as instructors, whether or not they are explicitly in the whitelist. If the bot application is [team owned](https://discord.com/developers/docs/topics/teams), all users on the team are counted as owners, and therefore counted as valid instructors. It is possible for instructors to remove themselves as well as other instructors.
+
+## Changing Required Attendance
+
+By default, a user is required to be present in [50% of snapshots](https://github.com/vile/discord-attendance-bot/blob/master/main.py#L43). To view the current required attendance, use the `/settings get-attendance` command. To change the current required attendance, use the `/settings set-attendance [rate]` command, where `rate` (denoted in decimal format, e.g., 0.5 = 50%) is the percentage of snapshots a user must be present in the counted as "in attendance."
+
+## Changing Snapshot Interval
+
+By default, a snapshot is taken [every 3 seconds](https://github.com/vile/discord-attendance-bot/blob/master/main.py#L46). To view the current snapshot interval, use the `/settings get-interval` command. To change the current snapshot interval, use the `/settings set-interval [interval]` command, where `interval` (denoted in whole seconds) is the amount of time between snapshots.
