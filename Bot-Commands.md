@@ -23,6 +23,8 @@ The bot application owner(s) are always counted as instructors, whether or not t
 
 # Settings
 
+By default, the minimum attendance rate (percentage) is [50%](https://github.com/vile/discord-attendance-bot/blob/master/main.py#L43) and the snapshot interval is [3 seconds](https://github.com/vile/discord-attendance-bot/blob/master/main.py#L46).
+
 | Command        | Description                                  | Usage                               |
 | -------------- | -------------------------------------------- | ----------------------------------- |
 | get-attendance | Get the current minimum attendance rate      | /settings get-attendance            |
