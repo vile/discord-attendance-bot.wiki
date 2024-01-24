@@ -13,7 +13,7 @@ Starting an attedance session is only supported in normal [voice channels](https
 
 # Instructor
 
-The bot application owner(s) are always counted as instructors, whether or not they are epxlicitly in the whitelist. If the bot application is [team owned](https://discord.com/developers/docs/topics/teams), all users on the team are counted as owners, and therefore counted as valid instructors. It is possible for instructors to remove themselves as well as other instructors.
+The bot application owner(s) are always counted as instructors, whether or not they are explicitly in the whitelist. If the bot application is [team owned](https://discord.com/developers/docs/topics/teams), all users on the team are counted as owners, and therefore counted as valid instructors. It is possible for instructors to remove themselves as well as other instructors.
 
 | Command | Description                                                 | Usage                         |
 | ------- | ----------------------------------------------------------- | ----------------------------- |
