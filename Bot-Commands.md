@@ -31,3 +31,11 @@ By default, the minimum attendance rate (percentage) is [50%](https://github.com
 | set-attendance | Set the minimum attendance rate (percentage) | /settings set-attendance \[rate\]   |
 | get-interval   | Get the current snapshot interval            | /settings get-interval              |
 | set-interval   | Set the snapshot interval (seconds)          | /settings set-interval \[interval\] |
+
+# Sync
+
+Required to show application commands in the guild. This is a text-based command (non-slash command), and is triggered by mentioning the bot (`<@BOT_USER_ID>`). See [command body](https://about.abstractumbra.dev/discord.py/2023/01/29/sync-command-example.html#command-body) ([archive](https://archive.ph/vsSFz)) for usage operators.
+
+| Command | Description                        | Usage                                       |
+| ------- | ---------------------------------- | ------------------------------------------- |
+| sync    | Sync commands to the current guild | `<@BOT_USER_ID>` sync [None/~/*/^/GUILD_ID] |
