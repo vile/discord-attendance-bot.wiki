@@ -2,6 +2,10 @@
 
 When self hosting the bot, some initial configuration is required. Such as adding users to the `Instructor` whitelist, which allows them to use commands with the bot, or changing settings for how the bot handles attendance. First, make sure you have followed the main [deployment and technical setup](https://github.com/vile/discord-attendance-bot?tab=readme-ov-file#usage) guide. Now that the bot is deployed, online, and in your server, you can start editing the bot's settings.
 
+# Syncing Guild Commands
+
+To make commands accessible, all slash commands need to be synced to the guild. Firstly, make sure the bot has `View Channel` and `Send Message` permissions in the channel you are mentioning it in, you can later revoke these permissions either at the role or channel level. Then, mention the bot followed by the `sync` command  and the `~` operator to sync all guild commands to the current guild. Such as `<@BOT_USER_ID> sync ~` (see [Sync command group](https://github.com/vile/discord-attendance-bot/wiki/Bot-Commands#sync)). This command should only need to be run once. 
+
 # Editing Bot Settings
 
 There are only three main settings that need to be changed on the bot: adding/remove users from the instructor whitelist, changing the attendance rate (the percentage of snapshots a user is required to be present in to be counted as "in attendace"), and the interval (in seconds) that the bot will take snapshots of the member list of the target channel. 
