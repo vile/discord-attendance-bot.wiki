@@ -14,6 +14,7 @@ PebbleHost allows for the automatic downloading and updating of bot files throug
 
 <details>
 <summary>PebbleHost Git Management</summary>
+<br>
 
 [![x-pebblehost-git-management.jpg](https://i.postimg.cc/tTTL21CV/x-pebblehost-git-management.jpg)](https://postimg.cc/xkwxd1m0)
 
@@ -29,6 +30,7 @@ While still in the "File Manager," find the `pebble-python-config.json` file and
 
 <details>
 <summary>Pebble Python Config JSON</summary>
+<br>
 
 [![x-pebblehost-pebble-config.jpg](https://i.postimg.cc/c4SNNLFP/x-pebblehost-pebble-config.jpg)](https://postimg.cc/yWvGms4T)
 
@@ -40,6 +42,7 @@ Now that you have properly configured your PebbleHost panel, click on "Restart" 
 
 <details>
 <summary>Console Output Example</summary>
+<br>
 
 [![x-pebblehost-starting-console.jpg](https://i.postimg.cc/CMCQkH46/x-pebblehost-starting-console.jpg)](https://postimg.cc/xqC5SmhK)
 
