@@ -5,7 +5,7 @@
     * [Attendance](https://github.com/vile/discord-attendance-bot/wiki/Bot-Commands#attendance)
     * [Instructor](https://github.com/vile/discord-attendance-bot/wiki/Bot-Commands#instructor)
     * [Settings](https://github.com/vile/discord-attendance-bot/wiki/Bot-Commands#settings)
-    * [Sync](https://github.com/vile/discord-attendance-bot/wiki/Bot-Commands#sync)
+    * [Dev](https://github.com/vile/discord-attendance-bot/wiki/Bot-Commands#dev)
 * [Setting up the Bot](https://github.com/vile/discord-attendance-bot/wiki/Setting-up-the-Bot)
     * [Preface](https://github.com/vile/discord-attendance-bot/wiki/Setting-up-the-Bot#preface)
     * [Syncing Guild Commands](https://github.com/vile/discord-attendance-bot/wiki/Setting-up-the-Bot#syncing-guild-commands)
