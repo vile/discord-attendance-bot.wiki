@@ -13,6 +13,8 @@
         * [Adding and Removing Instructors](https://github.com/vile/discord-attendance-bot/wiki/Setting-up-the-Bot#adding-and-removing-instructors)
         * [Changing Required Attendance](https://github.com/vile/discord-attendance-bot/wiki/Setting-up-the-Bot#changing-required-attendance)
         * [Changing Snapshot Interval](https://github.com/vile/discord-attendance-bot/wiki/Setting-up-the-Bot#changing-snapshot-interval)
+        * [Changing Auto-Clear](https://github.com/vile/discord-attendance-bot/wiki/Setting-up-the-Bot#changing-auto-clear)
+        * [Changing Important Ephemeral Messages](https://github.com/vile/discord-attendance-bot/wiki/Setting-up-the-Bot#changing-important-ephemeral-messages)
 * [Using the bot](https://github.com/vile/discord-attendance-bot/wiki/Using-the-bot)
     * [Preface](https://github.com/vile/discord-attendance-bot/wiki/Using-the-bot#preface)
     * [Taking Attendance](https://github.com/vile/discord-attendance-bot/wiki/Using-the-bot#taking-attendance)
