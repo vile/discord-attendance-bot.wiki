@@ -8,6 +8,7 @@ Starting an attedance session is only supported in normal [voice channels](https
 | ------- | ------------------------------------------------------------ | ----------------------------- |
 | start   | Start an attendance session                                  | /attendance start \[channel\] |
 | stop    | Stop the active attendance session                           | /attendance stop              |
+| stats   | Get stats for the active attendance session                  | /attendance stats             |
 | get     | Get an attendance report for the last active session         | /attendance get               |
 | clear   | Permanently delete all activity from the last active session | /attendance clear             |
 
@@ -25,12 +26,24 @@ The bot application owner(s) are always counted as instructors, whether or not t
 
 By default, the minimum attendance rate (percentage) is [50%](https://github.com/vile/discord-attendance-bot/blob/master/main.py#L43) and the snapshot interval is [3 seconds](https://github.com/vile/discord-attendance-bot/blob/master/main.py#L46).
 
-| Command        | Description                                  | Usage                               |
-| -------------- | -------------------------------------------- | ----------------------------------- |
-| get-attendance | Get the current minimum attendance rate      | /settings get-attendance            |
-| set-attendance | Set the minimum attendance rate (percentage) | /settings set-attendance \[rate\]   |
-| get-interval   | Get the current snapshot interval            | /settings get-interval              |
-| set-interval   | Set the snapshot interval (seconds)          | /settings set-interval \[interval\] |
+## Get
+
+| Command    | Description                                                           | Usage                    |
+|------------|-----------------------------------------------------------------------|--------------------------|
+| attendance | Get the current minimum attendance rate                               | /settings get attendance |
+| interval   | Get the current snapshot interval                                     | /settings get interval   |
+| auto-clear | Get the current auto clear settings                                   | /settings get auto-clear |
+| ephemeral  | Get whether or not important attendance commands are ephemeral or not | /settings get ephemeral  |
+
+## Set
+
+| Command    | Description                                                           | Usage                                              |
+|------------|-----------------------------------------------------------------------|----------------------------------------------------|
+| attendance | Set the minimum attendance rate                                       | /settings set attendance [rate]                    |
+| interval   | Set the snapshot interval                                             | /settings set interval [interval]                  |
+| auto-clear | Enable or disable snapshot auto clear for a specific event            | /settings set auto-clear [on_event] [should_clear] |
+| ephemeral  | Set whether or not important attendnace commanda are ephemeral or not | /settings set ephemeral [are_ephemeral]            |
+
 
 # Dev
 
