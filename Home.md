@@ -20,6 +20,7 @@
     * [Taking Attendance](https://github.com/vile/discord-attendance-bot/wiki/Using-the-bot#taking-attendance)
         * [Starting and Stopping a Session](https://github.com/vile/discord-attendance-bot/wiki/Using-the-bot#starting-and-stopping-a-session)
         * [Generating a Report](https://github.com/vile/discord-attendance-bot/wiki/Using-the-bot#generating-a-report)
+            * [Export to CSV](https://github.com/vile/discord-attendance-bot/wiki/Using-the-bot#export-to-csv)
         * [Clearing Attendance](https://github.com/vile/discord-attendance-bot/wiki/Using-the-bot#clearing-attendance)
 * [Managed Hosting with PebbleHost](https://github.com/vile/discord-attendance-bot/wiki/Managed-Hosting-with-PebbleHost)
     * [Preface](https://github.com/vile/discord-attendance-bot/wiki/Managed-Hosting-with-PebbleHost#preface)
