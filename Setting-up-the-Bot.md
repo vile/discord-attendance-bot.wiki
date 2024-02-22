@@ -16,8 +16,16 @@ Instructors are added and removed with the `/instructor add [member]` and `/inst
 
 ## Changing Required Attendance
 
-By default, a user is required to be present in [50% of snapshots](https://github.com/vile/discord-attendance-bot/blob/master/main.py#L43). To view the current required attendance, use the `/settings get-attendance` command. To change the current required attendance, use the `/settings set-attendance [rate]` command, where `rate` (denoted in decimal format, e.g., 0.5 = 50%) is the percentage of snapshots a user must be present in the counted as "in attendance." See the full [Settings command group](https://github.com/vile/discord-attendance-bot/wiki/Bot-Commands#settings).
+By default, a user is required to be present in [50% of snapshots](https://github.com/vile/discord-attendance-bot/blob/master/main.py#L43). To view the current required attendance, use the `/settings get attendance` command. To change the current required attendance, use the `/settings set attendance [rate]` command, where `rate` (denoted in decimal format, e.g., 0.5 = 50%) is the percentage of snapshots a user must be present in the counted as "in attendance." See the full [Settings command group](https://github.com/vile/discord-attendance-bot/wiki/Bot-Commands#settings).
 
 ## Changing Snapshot Interval
 
-By default, a snapshot is taken [every 3 seconds](https://github.com/vile/discord-attendance-bot/blob/master/main.py#L46). To view the current snapshot interval, use the `/settings get-interval` command. To change the current snapshot interval, use the `/settings set-interval [interval]` command, where `interval` (denoted in whole seconds) is the amount of time between snapshots. See the full [Settings command group](https://github.com/vile/discord-attendance-bot/wiki/Bot-Commands#settings).
+By default, a snapshot is taken [every 3 seconds](https://github.com/vile/discord-attendance-bot/blob/master/main.py#L46). To view the current snapshot interval, use the `/settings get interval` command. To change the current snapshot interval, use the `/settings set interval [interval]` command, where `interval` (denoted in whole seconds) is the amount of time between snapshots. See the full [Settings command group](https://github.com/vile/discord-attendance-bot/wiki/Bot-Commands#settings).
+
+## Changing Auto-Clear
+
+By default, snapshot data is **not** automatically cleared when a new session is started and/or when an attendance report is exported. To view the current auto-clear settings, use the `/settings get auto-clear` command. To change the current auto-clear settings, use the `/settings set auto-clear [on_event] [should_clear]` command, where `on_event` is the "event" where auto-clear can happen, and `should_clear` is whether or not snapshot data should be cleared. See the full [Settings command group](https://github.com/vile/discord-attendance-bot/wiki/Bot-Commands#settings).
+
+## Chaning Important Ephemeral Messages
+
+By default, "important" messages (those that might be useful to multiple users) are ephemeral (only viewable by the command executor). To view the current important ephemeral messages setting, use the `/settings get ephemeral` command. To change the current important ephemeral messages setting, use the `/settings set ephemeral [are_ephemeral]`, where `are_ephemeral` is whether or not important messages are ephemeral. See the full [Settings command group](https://github.com/vile/discord-attendance-bot/wiki/Bot-Commands#settings).
